@@ -1,0 +1,14 @@
+{
+  "title": "Simulator and experiment scripts for EAPR: Receding horizon control of routing and laser link sleep in LEO satellite constellations",
+  "upload_type": "software",
+  "version": "1.0",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "description": "Python simulator and scripts for all experiments of the EAPR study on routing and laser inter-satellite link sleep for battery life in LEO satellite constellations. All reported results can be regenerated with run_all.sh.",
+  "creators": [
+    {"name": "Thiruvenkadam, T.", "affiliation": "Vellore Institute of Technology"},
+    {"name": "Prabhakaran, M.", "affiliation": "Vellore Institute of Technology"},
+    {"name": "Balakrishna, Katari", "affiliation": "Vellore Institute of Technology"}
+  ],
+  "keywords": ["LEO satellite networks", "energy-aware routing", "laser inter-satellite links", "battery ageing", "receding-horizon control"]
+}
