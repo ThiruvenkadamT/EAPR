@@ -63,4 +63,7 @@ service life with calendar ageing, and the CPU time per epoch. EAPR runs of the 
 the optimality certificate of sampled epochs (`gaps`).
 
 ## Licence
-MIT, see `LICENSE`.
+
+This repository is released under the Creative Commons Attribution 4.0
+International licence (CC BY 4.0). See the LICENSE file. The files in data/
+keep their original Hypatia licence.
